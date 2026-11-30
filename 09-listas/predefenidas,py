@@ -1,0 +1,44 @@
+cantantes = ["shakira", "j balvin", "maluma", "ozuna", "bad bunny"]
+numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9 ,11 , 10,]
+
+# ordenar listas
+print(numeros)
+numeros.sort()
+print(numeros)
+
+# añadir elementos a una lista
+cantantes.append("daddy yankee")
+cantantes.insert(1,"broken")
+print(cantantes)
+
+# eliminar elementos de una lista
+
+cantantes.pop(1)
+cantantes.remove ("ozuna")
+print(cantantes)
+
+print("*******dar la vuelta a una lista*********")
+# dar la vuelta a una lista
+
+print(numeros)
+numeros.reverse()
+print(numeros)
+
+# buscar dentro de una lista
+print ("drake" in cantantes)
+print ("shakira" in cantantes)
+
+# contar elementos de una lista
+print("\n******* contar elementos de una lista*********")
+print(cantantes)
+print(len(cantantes))
+
+# cuantas veces aparce un elemento
+print("\n******* cuantas veces aparce un elemento*********")
+numeros.append(8)
+print(numeros.count(8))
+
+#unir listas
+print("\n******* unir listas*********")
+cantantes.extend(numeros)
+print(cantantes)

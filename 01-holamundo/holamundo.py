@@ -1,0 +1,1 @@
+print("hola mundo !!! soy Edward Mamian ., aprendiz de ADSO y estoy aprendiendo a programar en Python")
